@@ -68,3 +68,8 @@ Uses the Kaggle "NLP Mental Health Conversations" dataset for prompt design.
 ## Notes
 - The xAI Grok API is mocked for this POC. Replace with actual API key for production.
 - Budget: $0 (mocked API, free hosting).
+
+## License
+
+Original work is covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
+The referenced Kaggle dataset retains its own terms.
